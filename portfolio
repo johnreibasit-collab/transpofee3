@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>My Personal Portfolio</title>
+</head>
+
+<body>
+
+    <h1 style="color: lightblue;">My Personal Portfolio</h1>
+
+    <h2 style="color: black;">Introduction</h2>
+    <p>
+        Hi there! My name is John Rei Lennard I. Basit.
+        Welcome to my personal portfolio website!
+    </p>
+
+    <img src="me.jpeg" alt="My Picture" width="150" height="180">
+
+    <h2 style="color: red;">About Me</h2>
+    <p>
+        1. I am 19 years old.<br>
+        2. I am a student taking Bachelor of Science in Information Systems.<br>
+        3. I am currently studying at Lyceum of Southern Luzon.<br>
+        4. I enjoy playing games, cycling, listening to music, and sometimes drawing.<br>
+        5. I live in Balayan, Batangas.
+    </p>
+
+    <h2 style="color: blue;">My Hobbies and Interests</h2>
+    <p>
+        - Playing Games – I enjoy playing games during my free time because they help me relax and have fun.<br>
+
+        - Cycling – I enjoy cycling because it allows me to stay active and explore different places.<br>
+
+        - Listening to Music – I like listening to music because it helps me relax and improve my mood.<br>
+
+        - Drawing – I sometimes enjoy drawing as a way to express my creativity.
+    </p>
+
+    <h2 style="color: green;">My Skills</h2>
+    <p>
+        - Programming – I have basic knowledge of C++ programming and coding.<br>
+
+        - Problem-Solving – I can analyze problems and think of possible solutions.<br>
+
+        - Computer Skills – I have basic knowledge of using computers, applications, and online tools.
+    </p>
+
+    <h2 style="color: darkgreen;">My Goals</h2>
+    <p>
+        - Academic Goal – My goal is to finish college and gain more knowledge and skills that will help me in the future.<br>
+
+        - Career Goal – I want to achieve the things I want in life and have a stable and sustainable source of income.
+    </p>
+
+    <h2 style="color: darkblue;">My Contact Information</h2>
+
+    - My Email: johnreibasit@gmail.com<br>
+
+    - My Facebook Account: John Rei Basit
+
+</body>
+</html>
